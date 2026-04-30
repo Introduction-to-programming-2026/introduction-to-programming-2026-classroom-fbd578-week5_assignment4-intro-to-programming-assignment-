@@ -3,7 +3,9 @@
 // Run this. Does x and y actually swap in main?
 //
 // TODO: Explain below why the swap doesn't work:
-// ANSWER: ...
+// ANSWER: Because swap(x, y) passes copies of x and y, not the originals.
+// The function swaps its local variables a and b, but x and y in main
+// are untouched. When swap returns, a and b disappear.
 //
 // Hint: When you call swap(x, y), does the function receive x and y
 //       themselves, or copies of their values?
